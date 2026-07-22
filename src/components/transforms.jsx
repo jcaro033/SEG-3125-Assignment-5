@@ -19,7 +19,7 @@ function combinedBarChart(row1, row2,t) {
   
     return row1.map((row, index) => ({
         month: t(`months.${row.month}`),
-        percent: row2[index].temp / row.temp
+        percent: ((row2[index].temp  -row.temp)  / (row.temp + 273.15))*100
     }))
 }
 

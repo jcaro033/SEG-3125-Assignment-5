@@ -38,51 +38,51 @@ const resources = {
                 "11": "November",
                 "12": "December"
             },
-            "barChartTitle": "Increase percentage in tempature for {{region}} from {{year1}} to {{year2}}",
-            "lineChartTitle": "Tempatures for the month of {{month}} for {{region}} from {{year1}} to {{year2}}",
+            "barChartTitle": "Tempature increases for {{region}} from {{year1}} to {{year2}}",
+            "lineChartTitle": "Tempature increases for {{month}} for {{region}} from {{year1}} to {{year2}}",
             "changeLang": "Français"
         }
     },
     fr: {
-    translation: {
-        "appTitle": "Température au fil du temps",
-        "chooseRegion": "Choisir une région",
-        "chooseYear": "Choisir les années",
-        "chooseMonth": "Choisir un mois",
-        "provinces": {
-            "AB": "Alberta",
-            "BC": "Colombie-Britannique",
-            "MB": "Manitoba",
-            "NB": "Nouveau-Brunswick",
-            "NL": "Terre-Neuve-et-Labrador",
-            "NS": "Nouvelle-Écosse",
-            "NT": "Territoires du Nord-Ouest",
-            "NU": "Nunavut",
-            "ON": "Ontario",
-            "PE": "Île-du-Prince-Édouard",
-            "QC": "Québec",
-            "SK": "Saskatchewan",
-            "YT": "Yukon"
-        },
-        "months": {
-            "1": "Janvier",
-            "2": "Février",
-            "3": "Mars",
-            "4": "Avril",
-            "5": "Mai",
-            "6": "Juin",
-            "7": "Juillet",
-            "8": "Août",
-            "9": "Septembre",
-            "10": "Octobre",
-            "11": "Novembre",
-            "12": "Décembre"
-        },
-        "barChartTitle": "Pourcentage d’augmentation de la température pour {{region}} de {{year1}} à {{year2}}",
-        "lineChartTitle": "Températures du mois de {{month}} pour {{region}} de {{year1}} à {{year2}}",
-        "changeLang": "English"
+        translation: {
+            "appTitle": "Température au fil du temps",
+            "chooseRegion": "Choisir une région",
+            "chooseYear": "Choisir les années",
+            "chooseMonth": "Choisir un mois",
+            "provinces": {
+                "AB": "Alberta",
+                "BC": "Colombie-Britannique",
+                "MB": "Manitoba",
+                "NB": "Nouveau-Brunswick",
+                "NL": "Terre-Neuve-et-Labrador",
+                "NS": "Nouvelle-Écosse",
+                "NT": "Territoires du Nord-Ouest",
+                "NU": "Nunavut",
+                "ON": "Ontario",
+                "PE": "Île-du-Prince-Édouard",
+                "QC": "Québec",
+                "SK": "Saskatchewan",
+                "YT": "Yukon"
+            },
+            "months": {
+                "1": "Janvier",
+                "2": "Février",
+                "3": "Mars",
+                "4": "Avril",
+                "5": "Mai",
+                "6": "Juin",
+                "7": "Juillet",
+                "8": "Août",
+                "9": "Septembre",
+                "10": "Octobre",
+                "11": "Novembre",
+                "12": "Décembre"
+            },
+            "barChartTitle": "Variation de la température en pourcentage pour {{region}}, de {{year1}} à {{year2}}",
+            "lineChartTitle": "Températures du mois de {{month}} pour {{region}} de {{year1}} à {{year2}}",
+            "changeLang": "English"
+        }
     }
-}
 }
 
 i18n.use(initReactI18next).init({
